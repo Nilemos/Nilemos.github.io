@@ -1,3 +1,28 @@
-theme: jekyll-theme-minimal
-title: Backyard's Privacy Policy
-description: Политика конфиденциальности 
+# Основные метаданные
+title: Политика конфиденциальности
+description: Политика конфиденциальности для локального медиаплеера
+lang: ru-RU
+encoding: utf-8
+
+# Тема (встроенная в GitHub Pages, работает без remote_theme)
+theme: jekyll-theme-cayman
+
+# Настройки Markdown
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# SEO / соц. превью (поддерживается GitHub Pages из коробки)
+plugins:
+  - jekyll-seo-tag
+
+# Исключаем лишние файлы из сборки
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
+
+# Отключаем показ "View on GitHub" / "Download" кнопок cayman-темы
+show_downloads: false
