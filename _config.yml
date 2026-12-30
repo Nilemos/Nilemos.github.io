@@ -5,7 +5,7 @@ lang: ru-RU
 encoding: utf-8
 
 # Тема (встроенная в GitHub Pages, работает без remote_theme)
-theme: jekyll-theme-cayman
+theme: jekyll-theme-minimal
 
 # Настройки Markdown
 markdown: kramdown
